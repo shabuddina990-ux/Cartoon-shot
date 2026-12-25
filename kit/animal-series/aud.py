@@ -23,8 +23,8 @@ def whoosh(d=.35): t=T(d);b,a=butter(2,[500,3500],'band',fs=R);return lfilter(b,
 
 def bellt(f,d=1): t=T(d);return (np.sin(2*np.pi*f*t)+.4*np.sin(2*np.pi*f*2.76*t)*np.exp(-6*t)+.25*np.sin(2*np.pi*f*5.4*t)*np.exp(-14*t))*np.exp(-4*t)
 A=[p['a'] for p in TL['P']]
-for a in(2,5,6,10,12,15,17,19,22,24):add(X,A[a]-.16,whoosh(.3),.22)
-for a in(1,5+1,7,8,9,18,24):add(X,A[a]+.05,sweep(380,950,.09,3),.3)
+for a in(2,5,6,10,12,15,17,19,22):add(X,A[a]-.16,whoosh(.3),.22)
+for a in(1,5+1,7,8,9,18):add(X,A[a]+.05,sweep(380,950,.09,3),.3)
 for k in range(8):add(X,.2+k*.393,noise(.06,300,2500,6),.16)
 add(X,A[4]-.02,sweep(220,110,.4,2)+.5*sweep(233,116,.4,2),.35)
 for k,f in enumerate((1047,1319,1568,2093)):
