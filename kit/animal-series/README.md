@@ -2,7 +2,10 @@
 
 Narrated 2D Shorts, 1080x1920, 30-60 s. An animal does something strange, "you" guess wrong, the real reason is sweet, and a cliffhanger leads to the next part. The files as they are make Part 1, "Penguin and the rock" (40 s).
 
-- `vo.py`: list `L` is (scene number, words, pause after). It writes the voice and `tl.json`, the time of every line and word. `synth()` is the only place that makes speech.
+## Voice (tested and working since 2026-12-25: Kokoro, stock voice `am_fenrir`, speed 1.12)
+Run `bash setup_voice.sh` once per session: it installs the engine and downloads the model to `~/tts`. `vo.py` already uses it, so nothing has to be put in by hand. Keep `am_fenrir` as the narrator of the series. `vo.py` prints what speech recognition heard and how many words it understood: reword a line that is misheard. If the download is refused, the voice is not ready.
+
+- `vo.py`: list `L` is (scene number, words, pause after). It writes the voice and `tl.json`, the time of every line and word. Lines without a full stop at the end are spoken together with the next line.
 - `mk.py`: drawings. `pg()` draws a penguin (scarf = he, pink earmuffs = `fem`, purple hat = `thief`), `stone()`, `nest()`, `beach()`, `burst()`, `label()` the tilted coloured words, `cap()` the one-word captions. `s0`-`s13` are the scenes and use the line starts `A(n)` and ends `B(n)`.
 - `aud.py`: music and sound effects, placed by the line starts `A[n]`.
 - `bash build.sh OUT.mp4 preview`, then `python3 still.py s.jpg 1 5 9 ...` to look; `bash build.sh OUT.mp4` for the video.

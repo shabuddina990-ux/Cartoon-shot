@@ -1,10 +1,11 @@
-import os;os.makedirs('vo',exist_ok=True)
-import subprocess,json,numpy as np
+import os,sys,re,json,subprocess,difflib,numpy as np
 from scipy.io import wavfile
-R=44100
-# scene, text on screen, gap after
+from kokoro_onnx import Kokoro
+os.makedirs('vo',exist_ok=True)
+R=44100;VOICE='am_fenrir';SPEED=1.12;TTS=os.environ.get('TTS_DIR',os.path.expanduser('~/tts'))
+# (scene, words on screen and spoken, pause after)
 L=[(0,"This penguin has been carrying one rock",.03),(0,"for hours.",.28),
-(1,"You think he's hungry,",.1),(1,"so you offer him a fish.",.22),(1,"Wrong.",.35),
+(1,"You think he's hungry,",.1),(1,"so you offer him a fish.",.22),(1,"Nope!",.35),
 (2,"He's not hungry.",.18),(2,"He's shopping.",.32),
 (3,"Too big.",.2),(4,"Too pointy.",.2),(5,"Too ugly.",.35),
 (6,"Then he finds it.",.2),(6,"The perfect one.",.35),
@@ -14,23 +15,44 @@ L=[(0,"This penguin has been carrying one rock",.03),(0,"for hours.",.28),
 (10,"She looks at the rock.",.18),(10,"She looks at him.",.4),(11,"She said yes!",.5),
 (12,"But right behind them,",.15),(12,"somebody is stealing their rocks.",.35),
 (13,"Part two is next.",.9)]
-def synth(tx,i):
-    # Narrator. When a natural neural voice works, write its speech for tx to vo/{i}r.wav (44.1 kHz mono) here instead.
-    subprocess.run(['ffmpeg','-v','error','-y','-f','lavfi','-i',f'flite=textfile=vo/{i}.txt:voice=rms','-ar',str(R),'-ac','1',f'vo/{i}r.wav'],check=True)
-t=.12;parts=[];P=[]
-for i,(sc,tx,g) in enumerate(L):
-    open(f'vo/{i}.txt','w').write(tx)
-    synth(tx,i)
-    x=wavfile.read(f'vo/{i}r.wav')[1]/32768.;k=np.where(np.abs(x)>.012)[0]
-    pit=1.1+(.05 if tx[-1]=='!' else 0)-(.03 if tx in("Wrong.","Too ugly.") else 0)
-    af=(f'atrim={max(0,k[0]/R-.02)}:{k[-1]/R+.05},asetpts=PTS-STARTPTS,afftdn=nr=8:nf=-48,rubberband=pitch={pit}:tempo=1.0:formant=preserved:pitchq=quality:transients=smooth,'
-     'highpass=f=80,equalizer=f=280:t=q:w=1:g=-5,equalizer=f=1100:t=q:w=.8:g=4.5,equalizer=f=3000:t=q:w=1.2:g=2,aexciter=amount=1:drive=3:freq=5000:ceil=15000,highshelf=f=7500:g=3,acompressor=threshold=-22dB:ratio=3:attack=6:release=110:makeup=2')
-    subprocess.run(['ffmpeg','-v','error','-y','-i',f'vo/{i}r.wav','-af',af,'-ar',str(R),f'vo/{i}.wav'],check=True)
-    x=wavfile.read(f'vo/{i}.wav')[1];x=(x if x.ndim==1 else x[:,0])/32768.
-    x*=.17/np.sqrt((x[np.abs(x)>.02]**2).mean());pk=np.abs(x);x=np.where(pk>.7,np.sign(x)*(.7+.25*np.tanh((pk-.7)/.25)),x)
-    n=int(.01*R);x[:n]*=np.linspace(0,1,n);x[-n:]*=np.linspace(1,0,n)
-    d=len(x)/R;w=tx.split();ln=np.array([len(q.strip('.,!'))+1.6 for q in w],float);c=np.concatenate([[0],np.cumsum(ln)/ln.sum()])*(d-.05)
-    P.append(dict(sc=sc,a=round(t,3),b=round(t+d,3),w=[[q.strip('.,'),round(t+c[j],3)] for j,q in enumerate(w)]));parts.append((t,x));t+=d+g
+
+K=Kokoro(TTS+'/model.onnx',TTS+'/voices.npz')
+def clean(i,x,sr):
+    wavfile.write(f'vo/{i}r.wav',sr,(x/np.abs(x).max()*30000).astype(np.int16))
+    af='highpass=f=70,equalizer=f=250:t=q:w=1:g=-1.5,equalizer=f=3500:t=q:w=1.2:g=1.5,acompressor=threshold=-20dB:ratio=2.2:attack=8:release=120'
+    subprocess.run(['ffmpeg','-v','error','-y','-i',f'vo/{i}r.wav','-af',af,'-ar',str(R),'-ac','1',f'vo/{i}.wav'],check=True)
+    x=wavfile.read(f'vo/{i}.wav')[1]/32768.;k=np.where(np.abs(x)>.012)[0];x=x[max(0,k[0]-900):k[-1]+2600]
+    x=x*(.17/np.sqrt((x[np.abs(x)>.02]**2).mean()));p=np.abs(x);x=np.where(p>.7,np.sign(x)*(.7+.25*np.tanh((p-.7)/.25)),x)
+    n=int(.01*R);x[:n]*=np.linspace(0,1,n);x[-n*2:]*=np.linspace(1,0,n*2);return x
+# lines that belong to one sentence are spoken in one breath, for natural melody
+G=[];cur=[]
+for n,l in enumerate(L):
+    cur.append(n)
+    if l[1][-1] in '.!?':G.append(cur);cur=[]
+t=.12;parts=[]
+for g in G:
+    x,sr=K.create(' '.join(L[n][1] for n in g),voice=VOICE,speed=SPEED,lang='en-us');x=clean(g[0],x,sr);parts.append((t,x));t+=len(x)/R+L[g[-1]][2]
 D=round(t+.05,2);out=np.zeros(int(D*R)+R)
 for a,x in parts:s=int(a*R);out[s:s+len(x)]+=x
-np.save('vo.npy',out[:int(D*R)]);json.dump(dict(D=D,P=P),open('tl.json','w'));print(D);print([(p['sc'],p['a']) for p in P])
+out=out[:int(D*R)];np.save('vo.npy',out);wavfile.write('vo/all.wav',R,(np.clip(out,-1,1)*32767).astype(np.int16))
+# real word times from speech recognition, which also checks that the words can be understood
+from faster_whisper import WhisperModel
+from scipy.signal import resample_poly
+A16=resample_poly(out,160,441).astype(np.float32)
+W=[w for q in WhisperModel('base.en',device='cpu',compute_type='int8').transcribe(A16,word_timestamps=True,beam_size=5)[0] for w in q.words]
+nz=lambda s:re.sub(r"[^a-z0-9]",'',s.lower());say=[(n,w) for n,l in enumerate(L) for w in l[1].split()]
+m=difflib.SequenceMatcher(None,[nz(w) for _,w in say],[nz(w.word) for w in W],autojunk=False);T=[None]*len(say)
+for b in m.get_matching_blocks():
+    for k in range(b.size):T[b.a+k]=(W[b.b+k].start,W[b.b+k].end)
+hit=sum(q is not None for q in T);print('heard:',' '.join(w.word.strip() for w in W));print(f'understood {hit}/{len(say)} words')
+ends=[(a,a+len(x)/R) for a,x in parts];gi={n:k for k,g in enumerate(G) for n in g}
+for k,(n,w) in enumerate(say):
+    if T[k] is None:
+        lo=T[k-1][1] if k and T[k-1] else ends[gi[n]][0];nx=next((T[q][0] for q in range(k+1,len(say)) if T[q]),D);r=next((q for q in range(k,len(say)) if T[q]),len(say))-k+1;T[k]=(lo,lo+(nx-lo)/r)
+P=[];k=0
+for n,l in enumerate(L):
+    ws=l[1].split();q=T[k:k+len(ws)];a0,b0=ends[gi[n]];st=max(a0,q[0][0]) if n!=G[gi[n]][0] else a0
+    q=[list(z) for z in q];q[0][0]=st
+    for j in range(1,len(q)):q[j][0]=max(q[j][0],q[j-1][0]+.11)
+    P.append(dict(sc=l[0],a=round(float(st),3),b=round(float(max(q[-1][0]+.25,min(b0,q[-1][1]+.15))),3),w=[[w.strip('.,'),round(float(z[0]),3)] for w,z in zip(ws,q)]));k+=len(ws)
+json.dump(dict(D=D,P=P),open('tl.json','w'));print('length',D,[(p['sc'],p['a']) for p in P])
