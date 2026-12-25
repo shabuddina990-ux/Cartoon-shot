@@ -12,3 +12,6 @@ Run `bash setup_voice.sh` once per session: it installs the engine and downloads
 
 Look: thin dark outlines, paper texture, slow camera moves, a new picture every 2-3 seconds, one white caption word at y=1330, one tilted coloured label near y=420, a red cross on the wrong guess, short cutaway jokes.
 Voice to aim for: lively American narrator, median pitch near 150 Hz with a wide range (about 105-240 Hz), pauses near 0.3 s, music well below the voice. Use a stock voice, never a copy of a real person's.
+
+## Cat drawings: `cat-box/`
+`vo.py`, `mk.py` and `aud.py` for "Cat and the box" (40 s). Copy this whole folder to a work folder, then copy the three files over the originals. New drawings: `cat()` sitting cat, `hd()` cat head (glasses, towel, happy, lid), `boxcat()`/`boxB()`/`boxF()` cat in a box, `castle()`, `sofa()`, `man()` a person (standing or sitting), `vac()` sneaky vacuum, `rm(offset, night)` living room with a Christmas tree.
