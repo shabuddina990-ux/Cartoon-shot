@@ -15,3 +15,6 @@ Voice to aim for: lively American narrator, median pitch near 150 Hz with a wide
 
 ## Cat drawings: `cat-box/`
 `vo.py`, `mk.py` and `aud.py` for "Cat and the box" (40 s). Copy this whole folder to a work folder, then copy the three files over the originals. New drawings: `cat()` sitting cat, `hd()` cat head (glasses, towel, happy, lid), `boxcat()`/`boxB()`/`boxF()` cat in a box, `castle()`, `sofa()`, `man()` a person (standing or sitting), `vac()` sneaky vacuum, `rm(offset, night)` living room with a Christmas tree.
+
+## Dog drawings: `dog-sock/`
+`vo.py`, `mk.py` and `aud.py` for "Dog and the sock" (39 s). Use like `cat-box/`. Drawings: `dog()` sitting golden retriever, `trot()` walking, `lie()` lying, `dh()` dog head (sock, happy, tongue, phones, ear, lid, sad), `sock()` with colors, `stink()`, `door()`, `bed()`, `toy()`, `basket()`, `man()`/`face()` with `long:1` for a woman with long hair, `rm(offset, night)` living room without a Christmas tree.
