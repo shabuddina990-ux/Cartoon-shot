@@ -2,4 +2,4 @@
 2026-12-24 | He Robbed The Wrong House | Robber steals a Christmas package, doorbell camera, sweater from Mom
 2026-12-25 | He Broke In Dressed As Santa | Robber comes down the chimney as Santa, Mom makes him build a bike all night
 2026-12-25 | He carried this rock for hours… Part 1 | Animal series: penguin carries a rock as a proposal, a thief in a purple hat steals their stones
-2026-12-25 (queue) | She got a $200 cat castle… and picked the box Part 1 | Animal series: cat prefers the box because it feels safe and warm, makes room for you on a bad day, then the wall scratches back
+2026-12-26 | She got a $200 cat castle… and picked the box Part 1 | Animal series: cat prefers the box because it feels safe and warm, makes room for you on a bad day, then the wall scratches back
