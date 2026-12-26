@@ -18,3 +18,6 @@ Voice to aim for: lively American narrator, median pitch near 150 Hz with a wide
 
 ## Dog drawings: `dog-sock/`
 `vo.py`, `mk.py` and `aud.py` for "Dog and the sock" (39 s). Use like `cat-box/`. Drawings: `dog()` sitting golden retriever, `trot()` walking, `lie()` lying, `dh()` dog head (sock, happy, tongue, phones, ear, lid, sad), `sock()` with colors, `stink()`, `door()`, `bed()`, `toy()`, `basket()`, `man()`/`face()` with `long:1` for a woman with long hair, `rm(offset, night)` living room without a Christmas tree.
+
+## Squirrel drawings: `squirrel-nut/`
+`vo.py`, `mk.py` and `aud.py` for "Squirrel and the fake nut" (36 s). Use like `cat-box/`. Drawings: `sq()` sitting squirrel (arms hold, pat, down, up, think, hide; `f:-1` puts the tail on the left), `sh()` squirrel head (nut, puff, mask, grin, happy, sad, lid; colors `GR`, `RD`), `acorn()` (face, ghost), `jay()` blue jay, `feather()`, `hole()`, `dirt()`, `trunk()`, `snow()`, `cutg()` ground cut open, `yd(offset, night)` snowy back yard with a fence and an oak.

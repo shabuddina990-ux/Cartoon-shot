@@ -4,3 +4,4 @@
 2026-12-25 | He carried this rock for hours… Part 1 | Animal series: penguin carries a rock as a proposal, a thief in a purple hat steals their stones
 2026-12-26 | She got a $200 cat castle… and picked the box Part 1 | Animal series: cat prefers the box because it feels safe and warm, makes room for you on a bad day, then the wall scratches back
 2026-12-26 pm | Why does your dog steal your socks? Part 1 | Animal series: golden retriever steals socks because they smell like you, waits by the door, then a sock that isn't yours
+2026-12-26 (queue) | Why do squirrels bury nuts that aren't there? Part 1 | Animal series: squirrel fakes burying a nut to fool a masked thief, a forgotten nut becomes a tree, then his best spot is empty except for a blue feather
