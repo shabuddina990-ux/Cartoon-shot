@@ -3,14 +3,15 @@ Rule from the user: a Part 1 that passes 10,000 views gets a Part 2 (and so on).
 The user approved Part 1 below: keep this drawing style and the narrator am_fenrir.
 
 status | part | story | file | YouTube link | published | views (date checked)
-published | 1 | Penguin carries one rock for hours: it is a proposal. Ends with a neighbour stealing their stones | videos/2026-12-25-pm-penguin-rock-part-1.mp4 | https://www.youtube.com/shorts/jSh9sDJ0B98 | 2026-12-25 18:00 | not available yet, Metricool shows no number (2026-12-26 07:00)
+published | 1 | Penguin carries one rock for hours: it is a proposal. Ends with a neighbour stealing their stones | videos/2026-12-25-pm-penguin-rock-part-1.mp4 | https://www.youtube.com/shorts/jSh9sDJ0B98 | 2026-12-25 18:00 | not available yet, Metricool shows no number (2026-12-26 16:45)
 idea, make only after Part 1 passes 10,000 views | 2 | The thief in the purple hat: why the neighbour steals stones, and how the pair gets even | - | - | - | -
-scheduled 2026-12-26 08:00 | 1 | Cat gets a $200 castle and picks the box: four walls feel safe and cardboard is warm. Ends with the wall scratching back at 3 a.m. | videos/2026-12-26-am-cat-box-part-1.mp4 | - | - | -
+published | 1 | Cat gets a $200 castle and picks the box: four walls feel safe and cardboard is warm. Ends with the wall scratching back at 3 a.m. | videos/2026-12-26-am-cat-box-part-1.mp4 | https://www.youtube.com/shorts/tEV08fXn_7k | 2026-12-26 08:00 | not available yet, Metricool shows no number (2026-12-26 16:45)
 idea, make only after cat Part 1 passes 10,000 views | 2 | What is behind the wall at 3 a.m.: cats hear very high sounds, such as mice, that people cannot | - | - | - | -
-queued, not published (made 2026-12-26) | 1 | Golden retriever steals one sock a day: it smells like his favorite person. Waits by the door when the holidays end. Ends with a strange green sock under the bed | queue/dog-sock-part-1.mp4 (title and description in the .txt) | - | - | -
+for 2026-12-26 18:00 | 1 | Golden retriever steals one sock a day: it smells like his favorite person. Waits by the door when the holidays end. Ends with a strange green sock under the bed | videos/2026-12-26-pm-dog-sock-part-1.mp4 | - | - | -
 idea, make only after dog Part 1 passes 10,000 views | 2 | Whose sock is it: he goes out through the dog door at night, to a lonely neighbor who misses company | - | - | - | -
 
 Views check 2026-12-25 16:50 IST: no Part is published yet (Penguin Part 1 goes out at 18:00 today), so no next Part is due.
 Other candidates looked at 2026-12-25: otters sliding on snow, golden retriever snow zoomies, cats bringing dead mice.
 Views check 2026-12-26 07:00 IST: Metricool lists Penguin Part 1 (published 2026-12-25 18:00) but gives no view count yet; the public page could not be opened. No proof of 10,000, so no next Part was made. Check again next run.
 Other candidates looked at 2026-12-26: golden retriever snow walks (viral this month, but the reason is not well proven), capybaras (new at US zoos), sea otters holding hands, dogs tilting their heads (2021 study, good fact).
+Views check 2026-12-26 16:45 IST: Metricool returned no per-video rows for the channel (3 subscribers on 12-25); the public pages could not be opened. No proof of 10,000, so no next Part was made. Dog Part 1 taken from the queue for the 18:00 slot.
