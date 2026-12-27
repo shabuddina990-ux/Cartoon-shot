@@ -6,3 +6,4 @@
 2026-12-26 pm | Why does your dog steal your socks? Part 1 | Animal series: golden retriever steals socks because they smell like you, waits by the door, then a sock that isn't yours
 2026-12-27 am | Why do squirrels bury nuts that aren't there? Part 1 | Animal series: squirrel fakes burying a nut to fool a masked thief, a forgotten nut becomes a tree, then his best spot is empty except for a blue feather
 2026-12-27 pm | Why do foxes dive face first into snow? Part 1 | Animal series: fox hears a mouse under the snow and may aim with an inner compass, carries lunch home to his babies in spring, then the snow moves and it is too big for a mouse
+2026-12-27 (queue) | Why do sea otters wrap their babies in seaweed? Part 1 | Animal series: otter mom wraps her fluffy baby in seaweed as a seat belt while she dives for lunch, he rides on her belly, then the seaweed is empty and somebody is crying far away

@@ -13,6 +13,8 @@ published | 1 | Squirrel buries a nut that isn't there: he fakes it because a th
 idea, make only after squirrel Part 1 passes 10,000 views | 2 | The blue jay: jays watch where nuts are hidden and raid them, and can copy a hawk's call (check this fact first) | - | - | - | -
 for 2026-12-27 18:00 | 1 | Fox dives face first into the snow: he hears a mouse and may feel north like a compass. In spring he carries lunch home to his babies. Ends with the snow moving, too big for a mouse | videos/2026-12-27-pm-fox-snow-dive-part-1.mp4 | - | - | -
 idea, make only after fox Part 1 passes 10,000 views | 2 | What is under the snow: a ruffed grouse. It sleeps in a snow tunnel and bursts out with loud wings to startle a fox (true, NPS: https://home.nps.gov/articles/netn-species-spotlight-ruffed-grouse.htm) | - | - | - | -
+queued, not published (made 2026-12-27 pm) | 1 | Sea otter mom wraps her baby in seaweed: he is too fluffy to dive and would drift away. He rides home on her belly. Ends with empty seaweed and somebody crying far away | queue/otter-seaweed-part-1.mp4 (title and description in the .txt) | - | - | -
+idea, make only after otter Part 1 passes 10,000 views | 2 | She finds him by his cry: rescuers in Morro Bay played a lost pup's calls from a boat and the mother came (true, https://www.marinemammalcenter.org/news/watch-sea-otter-pup-reunite-with-its-mother) | - | - | - | -
 
 Views check 2026-12-25 16:50 IST: no Part is published yet (Penguin Part 1 goes out at 18:00 today), so no next Part is due.
 Other candidates looked at 2026-12-25: otters sliding on snow, golden retriever snow zoomies, cats bringing dead mice.
@@ -23,3 +25,4 @@ Other candidates looked at 2026-12-26 pm: crows bringing gifts (reason not prove
 Views check 2026-12-27 06:50 IST: Metricool again returned no per-video rows (4 subscribers on 12-26); the public pages could not be opened. No proof of 10,000, so no next Part was made. Squirrel Part 1 taken from the queue for the 08:00 slot.
 Other candidates looked at 2026-12-27: cats and golden retrievers in snow (viral 12-18 and 12-20), dog zoomies in snow, otters with a capybara, dogs with winter blues.
 Views check 2026-12-27 16:50 IST: Metricool now lists the first three Parts but the view field is empty for all (4 subscribers on 12-26); the public pages could not be opened. No proof of 10,000, so no next Part was made. Fox Part 1 taken from the queue for the 18:00 slot.
+Other candidates looked at 2026-12-27 pm: raccoons washing food (viral, but avoid now: a sad raccoon news story from Florida this month), cats kneading blankets (good for winter, several reasons), dogs extra cuddly in winter.
