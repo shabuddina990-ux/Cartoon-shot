@@ -28,3 +28,9 @@ Views check 2026-12-27 16:50 IST: Metricool now lists the first three Parts but 
 Other candidates looked at 2026-12-27 pm: raccoons washing food (viral, but avoid now: a sad raccoon news story from Florida this month), cats kneading blankets (good for winter, several reasons), dogs extra cuddly in winter.
 Views check 2026-12-27 19:37 IST, read from the public channel page: penguin 1.5K, cat box 1.7K, dog sock 1.3K, squirrel 1.1K, fox 675 (https://www.youtube.com/shorts/N866AkA4VJI, 90 minutes after publishing). Cartoons: Wrong House 1.2K, Santa 690. None has passed 10,000. 8 subscribers.
 How to read views: open https://www.youtube.com/channel/UCPe7HGq0713WxU82uGUamTA/shorts in the cloud browser (remote-browser tools). The channel's Shorts tab lists the views under every title without signing in; the single video pages do not open there.
+
+# Experiment series (main series since 2026-12-27, asked for by the user)
+Same rule: a Part passes 10,000 views, then its next Part; otherwise a new experiment at Part 1. Kit: kit/experiment.
+status | part | story | file | YouTube link | published | views (date checked)
+scheduled 2026-12-28 08:00 | 1 | Couch into a hovercraft: friction, leaf blower, shower curtain skirt, air pressure, fan. Ends with no brakes | videos/2026-12-28-am-couch-hovercraft-part-1.mp4 | - | - | -
+idea, make only after couch Part 1 passes 10,000 views | 2 | How to stop a hovercraft: cut the air and it drops on its skirt, turn the fan around (reverse thrust), and rudders to steer | - | - | - | -
