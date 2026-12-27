@@ -21,3 +21,6 @@ Voice to aim for: lively American narrator, median pitch near 150 Hz with a wide
 
 ## Squirrel drawings: `squirrel-nut/`
 `vo.py`, `mk.py` and `aud.py` for "Squirrel and the fake nut" (36 s). Use like `cat-box/`. Drawings: `sq()` sitting squirrel (arms hold, pat, down, up, think, hide; `f:-1` puts the tail on the left), `sh()` squirrel head (nut, puff, mask, grin, happy, sad, lid; colors `GR`, `RD`), `acorn()` (face, ghost), `jay()` blue jay, `feather()`, `hole()`, `dirt()`, `trunk()`, `snow()`, `cutg()` ground cut open, `yd(offset, night)` snowy back yard with a fence and an oak.
+
+## Fox drawings: `fox-snow/`
+`vo.py`, `mk.py` and `aud.py` for "Fox and the snow dive" (36 s). Use like `cat-box/`. Drawings: `fx()` sitting fox (arms down, up, think; `sc` scarf color; `f:-1` tail on the left), `fh()` fox head (ear, snowy, bag, happy, sad, lid, big), `leap()` jumping fox from the side, `stuck()` head down in the snow, `mouse()`, `comp()` compass, `bag()` lunch bag, `mound()` moving snow with eyes, `cuts()` snow cut open, `puffs()`, `arcs()` sound waves, `fld(kind, offset)` open field (0 snowy day, 1 snowy night, 2 spring).

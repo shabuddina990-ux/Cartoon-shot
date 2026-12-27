@@ -11,6 +11,8 @@ published | 1 | Golden retriever steals one sock a day: it smells like his favor
 idea, make only after dog Part 1 passes 10,000 views | 2 | Whose sock is it: he goes out through the dog door at night, to a lonely neighbor who misses company | - | - | - | -
 for 2026-12-27 08:00 | 1 | Squirrel buries a nut that isn't there: he fakes it because a thief is watching. A forgotten nut becomes a tree. Ends with an empty hiding spot and one blue feather | videos/2026-12-27-am-squirrel-fake-nut-part-1.mp4 | - | - | -
 idea, make only after squirrel Part 1 passes 10,000 views | 2 | The blue jay: jays watch where nuts are hidden and raid them, and can copy a hawk's call (check this fact first) | - | - | - | -
+queued, not published (made 2026-12-27 am) | 1 | Fox dives face first into the snow: he hears a mouse and may feel north like a compass. In spring he carries lunch home to his babies. Ends with the snow moving, too big for a mouse | queue/fox-snow-dive-part-1.mp4 (title and description in the .txt) | - | - | -
+idea, make only after fox Part 1 passes 10,000 views | 2 | What is under the snow: a ruffed grouse. It sleeps in a snow tunnel and bursts out with loud wings to startle a fox (true, NPS: https://home.nps.gov/articles/netn-species-spotlight-ruffed-grouse.htm) | - | - | - | -
 
 Views check 2026-12-25 16:50 IST: no Part is published yet (Penguin Part 1 goes out at 18:00 today), so no next Part is due.
 Other candidates looked at 2026-12-25: otters sliding on snow, golden retriever snow zoomies, cats bringing dead mice.
@@ -19,3 +21,4 @@ Other candidates looked at 2026-12-26: golden retriever snow walks (viral this m
 Views check 2026-12-26 16:45 IST: Metricool returned no per-video rows for the channel (3 subscribers on 12-25); the public pages could not be opened. No proof of 10,000, so no next Part was made. Dog Part 1 taken from the queue for the 18:00 slot.
 Other candidates looked at 2026-12-26 pm: crows bringing gifts (reason not proven, says Audubon), golden retriever snow walks (viral 12-18), baby cow's first moo (viral 12-03).
 Views check 2026-12-27 06:50 IST: Metricool again returned no per-video rows (4 subscribers on 12-26); the public pages could not be opened. No proof of 10,000, so no next Part was made. Squirrel Part 1 taken from the queue for the 08:00 slot.
+Other candidates looked at 2026-12-27: cats and golden retrievers in snow (viral 12-18 and 12-20), dog zoomies in snow, otters with a capybara, dogs with winter blues.
