@@ -1,25 +1,25 @@
 # One episode. who: dog | cat | ham. show='sign' = the dog holds the Cantina board (final CTA lines).
 # cap: caption pieces (words in CAPITALS turn yellow). mood: angry squint stare deadpan night silence. close=1: punch-in.
-SLUG='04_new_year_resolutions'
-HOOK=['Your pets review YOUR',"NEW YEAR'S RESOLUTIONS"]
-TAGS={'dog':('DESMOND','full-time good boy'),'cat':('MISS PAULETTE','owns the house'),'ham':('LIL TREVOR','professional runner')}
+SLUG='05_vet_visit'
+HOOK=['Your pets explain','THE VET VISIT']
+TAGS={'dog':('DESMOND','thought it was the park'),'cat':('MISS PAULETTE','not a carrier cat'),'ham':('LIL TREVOR','weighs one ounce')}
 LINES=[
-dict(who='dog',gap=.15,mood='angry',say="She say, new year, new me. The old you owe me a walk!",cap=['She say,','"NEW YEAR, new me."','Di OLD you','owe me a WALK!']),
-dict(who='cat',say="She want to wake up early. Me scream at five every morning!",cap=['She want to','WAKE UP early.','Me SCREAM at five','EVERY morning!']),
-dict(who='cat',gap=.35,close=1,mood='stare silence',speed=.92,say="You are welcome.",cap=['You are WELCOME.']),
-dict(who='ham',say="She buy a treadmill. Now it hold the laundry.",cap=['She buy a TREADMILL.','Now it hold','di LAUNDRY.']),
-dict(who='ham',gap=.3,close=1,mood='deadpan',speed=.92,say="Me run every single night. Nobody clap.",cap=['Me run','EVERY single night.','NOBODY clap.']),
-dict(who='dog',say="She want to eat clean. Me lick the kitchen floor. Very clean.",cap=['She want to EAT CLEAN.','Me lick','di KITCHEN floor.','VERY clean.']),
-dict(who='cat',mood='squint',say="She want to drink more water. My foot was in that glass.",cap=['She want to','drink MORE WATER.','My FOOT was','in dat glass.']),
-dict(who='dog',say="Then the vet say, the dog need a diet too.",cap=['Then di VET say,','di dog need','a DIET too.']),
-dict(who='dog',gap=.5,close=1,mood='silence angry',speed=.92,say="Excuse me? This is winter fur!",cap=['EXCUSE me?','Dis is WINTER FUR!']),
-dict(who='ham',say="January second. She is on the couch with a pizza.",cap=['JANUARY second.','She is on di couch','with a PIZZA.']),
-dict(who='cat',gap=.45,close=1,mood='stare',speed=.92,say="Two whole days. A new record.",cap=['Two WHOLE days.','A NEW RECORD.']),
+dict(who='dog',gap=.15,mood='angry',say="She say, car ride! She did not say where!",cap=['She say,','"CAR RIDE!"','She did NOT','say WHERE!']),
+dict(who='dog',gap=.45,close=1,mood='silence deadpan',speed=.92,say="It was the vet.",cap=['It was DI VET.']),
+dict(who='cat',say="She bring two towels and a box. Me bring ten claws.",cap=['She bring TWO TOWELS','and a box.','Me bring','TEN CLAWS.']),
+dict(who='cat',mood='squint',say="The doctor say my belly is big. No! Your table is small.",cap=['Di doctor say','my belly is BIG.','No! Your TABLE','is SMALL.']),
+dict(who='ham',say="My checkup cost ninety dollars.",cap=['My checkup cost','NINETY DOLLARS.']),
+dict(who='ham',gap=.4,close=1,mood='deadpan silence',speed=.92,say="She buy me for twelve.",cap=['She buy me','for TWELVE.']),
+dict(who='dog',mood='angry',say="Then they check my temperature. Nobody warn me where.",cap=['Then dem check','my TEMPERATURE.','NOBODY warn me','where.']),
+dict(who='cat',say="At home, me limp for three days. At the vet, me walk like a model.",cap=['At home, me LIMP','for THREE days.','At di vet, me walk','like a MODEL.']),
+dict(who='cat',gap=.4,close=1,mood='stare silence',speed=.92,say="Two hundred dollars, please.",cap=['TWO HUNDRED dollars,','please.']),
+dict(who='dog',say="But the doctor give me one cookie. Now he is my best friend.",cap=['But di doctor give me','ONE COOKIE.','Now he is my','BEST FRIEND.']),
+dict(who='ham',say="We were all very brave. Only she cry, when she have to pay.",cap=['We were all','very BRAVE.','Only SHE cry.','when she have','to PAY.']),
 dict(who='dog',show='sign',gap=.45,say="You want your pet to talk like this? Download Cantina. Right now!",ph="ju wˈaːnt jɔr pˈɛt tə tˈaːk lˈIk dˈɪs? dˈWnlˌoːd kantˈina. rˈIt nˈW!",cap=['You want your pet','to talk like dis?','DOWNLOAD CANTINA!','RIGHT NOW!']),
-dict(who='dog',show='sign',gap=.25,speed=.95,say="And save me some pizza.",cap=['And save me','some PIZZA.']),
+dict(who='dog',show='sign',gap=.25,speed=.95,say="And bring more cookies.",cap=['And bring','more COOKIES.']),
 ]
-CAPTION="""Your pets heard your New Year's resolutions, and they are not convinced. 😭🎆
+CAPTION="""She said "car ride." She did not say where. 😭🚗🐾
 
 Follow @petstalkback.in for more. ⭐
 
-#madewithcantina #ad #TalkingPets #FunnyAnimals #NewYear"""
+#madewithcantina #ad #TalkingPets #FunnyAnimals #VetVisit"""
