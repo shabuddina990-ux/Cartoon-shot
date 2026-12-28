@@ -8,3 +8,4 @@
 2026-12-27 pm | Why do foxes dive face first into snow? Part 1 | Animal series: fox hears a mouse under the snow and may aim with an inner compass, carries lunch home to his babies in spring, then the snow moves and it is too big for a mouse
 2026-12-27 (queue) | Why do sea otters wrap their babies in seaweed? Part 1 | Animal series: otter mom wraps her fluffy baby in seaweed as a seat belt while she dives for lunch, he rides on her belly, then the seaweed is empty and somebody is crying far away
 2026-12-28 am | Turning a couch into a hovercraft Part 1 | Experiment series: Ruby and her dog float a couch with a leaf blower and a shower curtain, then find out it has no brakes
+2026-12-28 (queue) | How snow tanks work: built step by step from a bathtub Part 1 | Experiment series: Ruby and her dog put a bathtub on two rug loops with wooden spoons for grip, pedal it over deep snow and up a hill, then find out it cannot turn

@@ -10,3 +10,7 @@ How a story is built: show the finished crazy machine moving in the first 2 seco
 - `bash build.sh OUT.mp4 preview`, `python3 still.py s.jpg 1 5 9 ...`, then `bash build.sh OUT.mp4`.
 
 Ideas not used yet: shopping cart into an elevator (counterweight), bathtub into a submarine (ballast), trash can into a steam-free water rocket model, bicycle into a washing machine (gears), umbrella into a wind turbine, bed into a boat (buoyancy), skateboard into a sail car.
+
+Finished episodes keep their three scripts in a folder of their own; copy them over `vo.py`, `mk.py`, `aud.py` to rebuild.
+- `bathtub-snow-tank/` (42 s). New drawings in its `mk.py`: `tub()` (base feet, wheels, tread; tilt, on = riders), `tread()` rug loop with rollers and spoons (n = how many), `rug()`, `spoon()`, `duck()`, `crew()`, `field(offset)` snowy dusk, `nightB` ski slope, `hill()`, `pine()`, `drift()`, `flakes()`, `spray()`, `bubbles()`, `snowman()`, `wheel()`, a snowcat in `s11`. In `aud.py`: `clack()` spoons, `crunch()` snow. Ground scrolls at roll * scale, so the tread does not slide.
+- "called pressure" was heard as "cold", "boot" as "boat": use "we call that", "foot".

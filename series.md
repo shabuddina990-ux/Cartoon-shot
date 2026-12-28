@@ -34,3 +34,8 @@ Same rule: a Part passes 10,000 views, then its next Part; otherwise a new exper
 status | part | story | file | YouTube link | published | views (date checked)
 scheduled 2026-12-28 08:00 | 1 | Couch into a hovercraft: friction, leaf blower, shower curtain skirt, air pressure, fan. Ends with no brakes | videos/2026-12-28-am-couch-hovercraft-part-1.mp4 | - | - | -
 idea, make only after couch Part 1 passes 10,000 views | 2 | How to stop a hovercraft: cut the air and it drops on its skirt, turn the fan around (reverse thrust), and rudders to steer | - | - | - | -
+queued, not published (made 2026-12-28 am) | 1 | Bathtub into a snow tank: wheels sink (pressure), two rug loops spread the weight, wooden spoons grip, pedals drive it. Real machine: snowcat. Ends with no steering and a giant snowman ahead | queue/bathtub-snow-tank-part-1.mp4 (title and description in the .txt) | - | - | -
+idea, make only after bathtub Part 1 passes 10,000 views | 2 | How a tank turns: slow one track and the other swings it round, run them opposite ways and it spins on the spot | - | - | - | -
+
+Views check 2026-12-28 06:50 IST: not readable. No cloud browser tools in the session, the public page could not be fetched, Metricool returned no video rows. Treated as none passed, so no next Part was made. The 08:00 slot already held the couch hovercraft (scheduled 2026-12-27 19:47), so no new post was created.
+Other candidates looked at 2026-12-28: trash can into a snow thrower (skipped: spinning blades), shopping cart into an elevator (skipped: heights).
