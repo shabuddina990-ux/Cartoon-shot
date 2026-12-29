@@ -1,5 +1,21 @@
-# 3D suspense Short (three.js, English, several voices)
-First video: "It's Not Dad" (AI voice at the door, 3 AM), scheduled for 2026-12-30 08:00. See series.md.
-1. `npm i three@0.170` here, voices as in kit/experiment/setup_voice.sh, then `python3 vo.py` (st.npz, tl.json)
-2. `python3 drv.py still s.jpg 1 5 9` to look, then `drv.py render 0 960 p1.mp4` and `render 960 1921 p2.mp4` in parallel (about 10 min)
-3. `python3 aud.py`, loudnorm to a2.wav, `chk.py` for intelligibility, concat and mux
+# 3D suspense Shorts (three.js, English, one voice per character). Evening slot, 18:00 IST, since 2026-12-30
+First episode: "It's Not Dad" (AI copy of Dad's voice at the door, 3 AM). The files here are that episode; the user liked it and wants more like it.
+
+## Make an episode
+Work in a copy: `cp -r kit/suspense-3d /tmp/ep && cd /tmp/ep && bash setup.sh <repo>/kit/experiment` (ends with "3d kit ready").
+1. vo.py: `RO` = roles (stock voice, speed, pitch), `L` = lines (role, text, pause after). Run it: writes st.npz (a stem per role) and tl.json (line and word times, mouth envelope). "??" lists lines heard differently: reword unless only spelling or numbers differ.
+2. s.html: `person({...})` characters (Mia, Mom, Dad; styles mia/mom/dad), `hoodie()` hidden figures, the house inside (z>0, front door at z=0) and outside (z<0). `SH` = the shots [start time, function(t)], tied to the lines with A(i) start and B(i) end. Each shot calls inside() or outside(), poses people (`m:talk(t,'ROLE')` moves the mouth; fear, mad, up, tired, sm; lx/ly eyes; al/ar hand positions), then setC(camera, target, fov), kl(key light), rl(rim light).
+   All of SH, the clock texts, the UI flags, the flashes FL, the hook text in over(), `ring`, `spk.visible` and CO (caption names and colours) belong to the old story: change them all.
+3. `python3 drv.py still s1.jpg 0.5 3 6 ...` at least one still per shot, look, fix, look again. A new camera is wrong the first time more often than not.
+4. aud.py: voices with speaker and phone filters, rain, wind, drones, heartbeat, stings, doorbell. Its indexes A[..]/B[..] and the `out` list belong to the old story: change them all. Voice over rest should stay 15 dB or more.
+5. `bash build.sh out.mp4` (about 6 to 10 minutes on 2 cores), then read what chk.py heard and look at a sheet of the finished file.
+
+## What was learned
+- fov is multiplied by 1.34 indoors; a close-up needs the camera about 1 m from the face. A face looking at the door or the panel is only visible from beside the door, turn her body toward the camera.
+- Light faces from the camera's side; other people in the shot must not stand in the speaker's shadow. Night outside needs strong lights (kl 60 to 170) or nothing shows.
+- Figures behind the car: look over the hood or trunk, not through the cabin.
+- Bottom 400 px and the lower right edge stay free; captions at y 1440.
+
+## Stories
+45 to 65 seconds. Hook in the first 2 seconds (short text plus a scary line), a new turn every 8 to 10 seconds, a reveal in the middle, a clever and safe way out, a last beat that comes back, and a question to the viewer. Home, phone, neighbour, camera, car park, elevator, camping: a different place and trick each time, so new sets and at least one new character. A real current US worry (scam calls, porch pirates, smart home, strange texts) works best.
+Suspense only: no blood, weapons, violence, child in danger, real people or real cases, supernatural copycat of known films. Teach the safe thing (don't open, call 911, ask for a code word). Never copy another channel's story or characters; stock voices only.

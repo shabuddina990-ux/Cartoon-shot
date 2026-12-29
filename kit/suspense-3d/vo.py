@@ -2,7 +2,7 @@ import re,json,subprocess,difflib,numpy as np
 from scipy.io import wavfile
 from scipy.signal import resample_poly
 from kokoro_onnx import Kokoro
-R=44100;T0='/home/claude/tts/'
+R=44100;import os;T0=os.path.expanduser('~/tts/');os.makedirs('vo',exist_ok=True)
 vs={v:np.fromfile(T0+v+'.bin',np.float32).reshape(-1,1,256) for v in('af_heart','af_bella','am_michael','af_sarah','af_nova')}
 np.savez('voices.npz',**vs);K=Kokoro(T0+'model.onnx','voices.npz')
 # role: voice, speed, pitch
