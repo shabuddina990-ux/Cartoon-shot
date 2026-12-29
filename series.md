@@ -47,3 +47,7 @@ Views check 2026-12-28 16:45 IST: not readable. No cloud browser tools in the se
 Other candidates looked at 2026-12-28 pm: office chair into a sail car (wind storms), bicycle into a washing machine (New Year cleaning reset), umbrella into a wind turbine.
 Views check 2026-12-29 06:50 IST: not readable. No cloud browser tools in the session, the channel page needed an approval nobody could give, Metricool returned no video rows (11 subscribers on 12-28). Treated as none passed, so no next Part was made. Bunk bed claw machine Part 1 taken from the queue for the 08:00 slot.
 Other candidates looked at 2026-12-29: umbrella into a wind turbine (coastal storm on the East Coast), treadmill into an airport baggage carousel (holiday bag delays), laundry basket into a backyard roller coaster (skipped: riding it could be copied).
+
+Upload error 2026-12-29 08:00: Metricool's shared daily YouTube upload quota was used up ("Quota exceeded ... Video Uploads per day"). It resets at midnight Pacific time (13:30 IST in winter, 12:30 in summer). The claw machine post was moved to 14:00 the same day with updateScheduledPost.
+For every run: when getScheduledPosts shows an earlier Short of the last 24 hours with status ERROR and this quota message, and the channel does not have it, move that same post with updateScheduledPost (never a second post) to a time after the reset and at least two hours from the 18:00 Short, and say so in the report.
+Views read 2026-12-29 08:28 IST from the channel page: couch 1.2K, bathtub 1.1K. 12 subscribers.
