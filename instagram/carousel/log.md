@@ -3,3 +3,4 @@
 2026-12-26 | boxoffice9920 | Jumanji: Open World sets Christmas Day opening record ($25.8M)
 2026-12-27 | boxoffice9920 | Christmas weekend near-record ~$280M: Doomsday ~$120M 2nd weekend, Jumanji: Open World ~$56M
 2026-12-28 | boxoffice9920 | Werwulf (Robert Eggers) opens to $20M over Christmas weekend, near-twin of Nosferatu debut
+2026-12-29 | boxoffice9920 | Avengers: Doomsday crosses $1.5B worldwide ($1.54B, $637M domestic) in two weekends; Disney passes $6B for 2026
