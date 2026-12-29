@@ -61,3 +61,5 @@ Same 10,000 rule. The user asked on 2026-12-30 for this kind in the 18:00 slot e
 status | part | story | file | YouTube link | published | views (date checked)
 for 2026-12-30 08:00 | 1 | It's Not Dad: an AI copy of Dad's voice at the door at 3 AM, code word saves them | videos/2026-12-30-am-its-not-dad-part-1.mp4 | - | - | -
 idea, make only after It's Not Dad Part 1 passes 10,000 views | 2 | The next caller sounds like Mia and knows the family has a code word | - | - | - | -
+for 2026-12-30 18:00 | 1 | He said our tire was flat: Mia checks the dashboard, a second car waits in the dark, gas station. Ends with something blinking red under the bumper | videos/2026-12-30-pm-flat-tire-part-1.mp4 | - | - | -
+idea, make only after Flat Tire Part 1 passes 10,000 views | 2 | The blinking thing is a hidden tracker: how they find it and who gets led where | - | - | - | -

@@ -19,3 +19,6 @@ Work in a copy: `cp -r kit/suspense-3d /tmp/ep && cd /tmp/ep && bash setup.sh <r
 ## Stories
 45 to 65 seconds. Hook in the first 2 seconds (short text plus a scary line), a new turn every 8 to 10 seconds, a reveal in the middle, a clever and safe way out, a last beat that comes back, and a question to the viewer. Home, phone, neighbour, camera, car park, elevator, camping: a different place and trick each time, so new sets and at least one new character. A real current US worry (scam calls, porch pirates, smart home, strange texts) works best.
 Suspense only: no blood, weapons, violence, child in danger, real people or real cases, supernatural copycat of known films. Teach the safe thing (don't open, call 911, ask for a code word). Never copy another channel's story or characters; stock voices only.
+
+## Second set: flat-tire-car/ (copy its files over the ones in your working copy to use it)
+Mom and Mia inside a moving car at night: car interior, scrolling road with trees, mkCar(color, suv), a stranger at the window, gas station, dashboard screen, chips with a distance. The world scrolls, our car stays at 0 facing -z. Files in this folder are for other stories too: new place, new trick each time.
