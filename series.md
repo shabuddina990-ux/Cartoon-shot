@@ -55,3 +55,9 @@ For every run: when getScheduledPosts shows an earlier Short of the last 24 hour
 Views read 2026-12-29 08:28 IST from the channel page: couch 1.2K, bathtub 1.1K. 12 subscribers.
 Views check 2026-12-29 16:50 IST: not readable. No cloud browser tools in the session, the channel page needed an approval nobody could give, Metricool lists the videos without view numbers (11 subscribers on 12-28). Treated as none passed, so no next Part was made. New Year's ball drop Part 1 taken from the queue for the 18:00 slot.
 Other candidates looked at 2026-12-29 pm: bicycle into a washing machine (New Year laundry reset), office chair into a sail car (wind storms), umbrella into a wind turbine. Maglev chosen: China's maglev speed tests are in the news.
+
+# 3D suspense series (kit/suspense-3d; the user saw Part 1 on 2026-12-30 and asked for it in the morning slot)
+Same 10,000 rule. The daily run keeps making experiments; the 08:00 slot of 2026-12-30 is already taken by this post (scheduled in Metricool), so do not post another one there.
+status | part | story | file | YouTube link | published | views (date checked)
+for 2026-12-30 08:00 | 1 | It's Not Dad: an AI copy of Dad's voice at the door at 3 AM, code word saves them | videos/2026-12-30-am-its-not-dad-part-1.mp4 | - | - | -
+idea, make only after It's Not Dad Part 1 passes 10,000 views | 2 | The next caller sounds like Mia and knows the family has a code word | - | - | - | -

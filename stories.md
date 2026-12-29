@@ -12,3 +12,4 @@
 2026-12-29 am | How a claw machine works: built step by step from a bunk bed Part 1 | Experiment series: Ruby and her dog hang salad tongs in a ring of tape from a roller skate on a bunk bed, grab plush toys, then the claw won't let go
 2026-12-29 pm | How the New Year's ball drop works: built step by step from a yoga ball Part 1 | Experiment series: Ruby and her dog lower a yoga ball down a flagpole with dog food as a counterweight and a pudding brake, then the dog eats the brake
 2026-12-29 (queue) | How a maglev train works: built step by step from a shopping cart Part 1 | Experiment series: Ruby and her dog swap the squeaky wheels of a shopping cart for magnets, add pool noodle walls and soup can coils, then every spoon in town chases them
+2026-12-30 am | Dad's voice was at the door at 3 AM. Dad was inside. | 3D suspense: a speaker plays an AI copy of Dad's voice at the door while two people hide behind the car, the family calls 911 and picks a secret code word
