@@ -10,4 +10,4 @@
 2026-12-28 am | Turning a couch into a hovercraft Part 1 | Experiment series: Ruby and her dog float a couch with a leaf blower and a shower curtain, then find out it has no brakes
 2026-12-28 pm | How snow tanks work: built step by step from a bathtub Part 1 | Experiment series: Ruby and her dog put a bathtub on two rug loops with wooden spoons for grip, pedal it over deep snow and up a hill, then find out it cannot turn
 2026-12-29 am | How a claw machine works: built step by step from a bunk bed Part 1 | Experiment series: Ruby and her dog hang salad tongs in a ring of tape from a roller skate on a bunk bed, grab plush toys, then the claw won't let go
-2026-12-29 (queue) | How the New Year's ball drop works: built step by step from a yoga ball Part 1 | Experiment series: Ruby and her dog lower a yoga ball down a flagpole with dog food as a counterweight and a pudding brake, then the dog eats the brake
+2026-12-29 pm | How the New Year's ball drop works: built step by step from a yoga ball Part 1 | Experiment series: Ruby and her dog lower a yoga ball down a flagpole with dog food as a counterweight and a pudding brake, then the dog eats the brake
