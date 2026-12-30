@@ -69,3 +69,5 @@ for 2026-12-30 18:00 | 1 | He said our tire was flat: Mia checks the dashboard, 
 idea, make only after Flat Tire Part 1 passes 10,000 views | 2 | The blinking thing is a hidden tracker: how they find it and who gets led where | - | - | - | -
 
 Upload error 2026-12-30 08:00: the same Metricool quota again (second morning in a row). It's Not Dad moved to 13:40 the same day with updateScheduledPost; do not post it a second time.
+Views read 2026-12-30 09:14 IST through Windsor (youtube, account 296457): cat box 1779, penguin 1526, fox 1353, dog sock 1338, Wrong House 1292, couch 1227, squirrel 1213, bathtub 1205, ball drop 1093, claw 1043, Santa 687. None has passed 10,000.
+Since 2026-12-30: the morning video is uploaded the evening before (18:05 task, Windsor, publish_at 09:00). It's Not Dad also went to Instagram @rexopov.lab and Facebook Flixyhub on 2026-12-30 09:08; on YouTube it is due at 13:40 through Metricool.
