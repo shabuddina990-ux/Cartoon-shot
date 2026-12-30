@@ -1,25 +1,25 @@
 # One episode. who: dog | cat | ham. show='sign' = the dog holds the Cantina board (final CTA lines).
 # cap: caption pieces (words in CAPITALS turn yellow). mood: angry squint stare deadpan night silence. close=1: punch-in.
-SLUG='13_robot_vacuum'
-HOOK=['Your pets just met','THE ROBOT VACUUM']
-TAGS={'dog':('DESMOND','head of security'),'cat':('MISS PAULETTE','new owner of a car'),'ham':('LIL TREVOR','never touching the floor')}
+SLUG='14_pet_sitter'
+HOOK=['Your pets review','THE PET SITTER']
+TAGS={'dog':('DESMOND','has not eaten in 9 minutes'),'cat':('MISS PAULETTE','does not exist'),'ham':('LIL TREVOR','jogs at 2 a.m.')}
 LINES=[
-dict(who='dog',gap=.15,mood='angry',say="There is a robot in my house, eating my crumbs!",cap=['There is a ROBOT','in my house,','EATING MY CRUMBS!']),
-dict(who='cat',mood='squint',say="That is not a robot. That is my new car.",cap=['Dat is not','a ROBOT.','Dat is MY','NEW CAR.']),
-dict(who='dog',say="Me bark at it. It bump my foot and keep driving!",cap=['Me BARK at it.','It BUMP my foot','and KEEP DRIVING!']),
-dict(who='ham',close=1,say="It eat one sock already. Me is smaller than a sock!",cap=['It EAT one','SOCK already.','Me is SMALLER','than a SOCK!']),
-dict(who='cat',gap=.4,mood='deadpan silence',speed=.95,say="Then stay off the road, Trevor.",cap=['Den stay','OFF DI ROAD,','Trevor.']),
-dict(who='dog',mood='squint',say="She call it a good boy. Excuse me? That is my job!",cap=['She call it a','GOOD BOY.','EXCUSE ME?','Dat is MY JOB!']),
-dict(who='cat',say="It get stuck under the couch. Me just sit there and watch.",cap=['It get STUCK','under di couch.','Me just SIT there','and WATCH.']),
-dict(who='ham',close=1,say="At night, it sleep on a charger. Me want a charger!",cap=['At night,','it SLEEP on','a CHARGER.','Me want','a CHARGER!']),
-dict(who='dog',gap=.4,close=1,mood='deadpan silence',speed=.95,say="Last night, me had a little accident on the rug.",cap=['Last night, me had','a little ACCIDENT','on DI RUG.']),
-dict(who='cat',close=1,mood='squint',say="And the robot drive right through it. Every room. Every room!",cap=['And di robot drive','RIGHT THROUGH it.','EVERY ROOM.','EVERY ROOM!']),
-dict(who='dog',say="So who is the good boy now?",cap=['So who is di','GOOD BOY now?']),
+dict(who='dog',gap=.15,mood='angry',say="She went on vacation, and left us with a teenager!",cap=['She went on','VACATION,','and left us with','a TEENAGER!']),
+dict(who='cat',mood='squint',say="She left him four pages of instructions. He read one.",cap=['She left him','FOUR PAGES of','instructions.','He read ONE.']),
+dict(who='dog',say="Me told him nobody feed me. Now me get dinner three times!",cap=['Me told him','NOBODY feed me.','Now me get dinner','THREE TIMES!']),
+dict(who='ham',close=1,say="He gave me fish food. We do not have a fish!",cap=['He gave me','FISH FOOD.','We do not','HAVE A FISH!']),
+dict(who='cat',gap=.4,mood='deadpan silence',speed=.95,say="Me hide for three days. He think she made up the cat.",cap=['Me hide for','THREE DAYS.','He think she','MADE UP di cat.']),
+dict(who='dog',say="She call us on video. Me lick the phone, and hang up on her!",cap=['She call us','on VIDEO.','Me LICK di phone,','and HANG UP on her!']),
+dict(who='ham',close=1,say="He check on me at two in the morning. Me was jogging!",cap=['He check on me at','TWO in di MORNING.','Me was JOGGING!']),
+dict(who='cat',mood='squint',say="He sit in my chair. Me puke in his shoe.",cap=['He sit in','MY CHAIR.','Me PUKE','in his SHOE.']),
+dict(who='ham',close=1,say="She is home! Quick! Everybody look hungry!",cap=['She is HOME!','QUICK!','Everybody','LOOK HUNGRY!']),
+dict(who='dog',gap=.4,close=1,mood='deadpan silence',speed=.95,say="Me ran right past her, and jump on the teenager!",cap=['Me ran','RIGHT PAST her,','and JUMP on','di TEENAGER.']),
+dict(who='cat',close=1,mood='squint',say="Look at her face. Best souvenir ever.",cap=['Look at HER FACE.','BEST SOUVENIR','EVER.']),
 dict(who='dog',show='sign',gap=.45,say="You want your pet to talk like this? Download Cantina. Right now!",ph="ju wˈaːnt jɔr pˈɛt tə tˈaːk lˈIk dˈɪs? dˈWnlˌoːd kantˈina. rˈIt nˈW!",cap=['You want your pet','to talk like dis?','DOWNLOAD CANTINA!','RIGHT NOW!']),
-dict(who='dog',show='sign',gap=.25,speed=.95,say="The robot is back in the box.",cap=['Di robot is','BACK IN','DI BOX.']),
+dict(who='dog',show='sign',gap=.25,speed=.95,say="She can go back on vacation now.",cap=['She can GO BACK','on VACATION now.']),
 ]
-CAPTION="""She bought a robot vacuum. The dog had one accident. You know the rest. 😭🤖🐾
+CAPTION="""She left four pages of instructions. The pet sitter read one. 😭🧳🐾
 
 Follow @petstalkback.in for more. ⭐
 
-#madewithcantina #ad #TalkingPets #FunnyAnimals #RobotVacuum"""
+#madewithcantina #ad #TalkingPets #FunnyAnimals #PetSitter"""
