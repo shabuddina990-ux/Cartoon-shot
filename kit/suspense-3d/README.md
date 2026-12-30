@@ -1,4 +1,4 @@
-# 3D suspense Shorts (three.js, English, one voice per character). Evening slot, 18:00 IST, since 2026-12-30
+# 3D suspense Shorts (three.js, English, one voice per character). Both daily slots since 2026-12-31
 First episode: "It's Not Dad" (AI copy of Dad's voice at the door, 3 AM). The files here are that episode; the user liked it and wants more like it.
 
 ## Make an episode
@@ -17,7 +17,7 @@ Work in a copy: `cp -r kit/suspense-3d /tmp/ep && cd /tmp/ep && bash setup.sh <r
 - Bottom 400 px and the lower right edge stay free; captions at y 1440.
 
 ## Stories
-45 to 65 seconds. Hook in the first 2 seconds (short text plus a scary line), a new turn every 8 to 10 seconds, a reveal in the middle, a clever and safe way out, a last beat that comes back, and a question to the viewer. Home, phone, neighbour, camera, car park, elevator, camping: a different place and trick each time, so new sets and at least one new character. A real current US worry (scam calls, porch pirates, smart home, strange texts) works best.
+30 to 40 seconds (since 2026-12-30; the first two were 57 and 64). The strangest picture of the story is in the very first frame, bright and already moving, first word within 0.3 seconds, first cut within 2 seconds, hook text of at most 6 words: about half of the viewers swipe away right there. A new turn every 5 to 7 seconds, a reveal in the middle, a clever and safe way out, a last beat that comes back, and a question to the viewer. Home, phone, neighbour, camera, car park, elevator, camping: a different place and trick each time, so new sets and at least one new character. A real current US worry (scam calls, porch pirates, smart home, strange texts) works best.
 Suspense only: no blood, weapons, violence, child in danger, real people or real cases, supernatural copycat of known films. Teach the safe thing (don't open, call 911, ask for a code word). Never copy another channel's story or characters; stock voices only.
 
 ## Second set: flat-tire-car/ (copy its files over the ones in your working copy to use it)
