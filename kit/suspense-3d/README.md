@@ -22,3 +22,9 @@ Suspense only: no blood, weapons, violence, child in danger, real people or real
 
 ## Second set: flat-tire-car/ (copy its files over the ones in your working copy to use it)
 Mom and Mia inside a moving car at night: car interior, scrolling road with trees, mkCar(color, suv), a stranger at the window, gas station, dashboard screen, chips with a distance. The world scrolls, our car stays at 0 facing -z. Files in this folder are for other stories too: new place, new trick each time.
+
+## Third set: hotel-tv/ (made 2026-12-30, 38 seconds)
+Hotel room 217 (TV wall at z=0, bed at the back, smoke detector, desk phone) and a lobby with a front desk, both in s.html; clerk, Ava, Jay (style 'jay'). `RT`/`spy` draw a second camera's live picture onto the TVs: move `spy` for another angle. `UI.cam` = full-screen view of the hidden camera. `beam(from,to)` = flashlight.
+- People at z 2.5 looking at the TV: camera at z 0.4 to 1.0, fov 52 to 62, aim at y 1.2 so the mouth stays above the captions.
+- A phone voice with a short "Front desk." was heard wrong; a full sentence ("This is the front desk.") works.
+- Download refused with 429 on a shared address: the message says how long to wait.
