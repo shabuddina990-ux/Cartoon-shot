@@ -5,3 +5,4 @@
 2026-12-28 | boxoffice9920 | Werwulf (Robert Eggers) opens to $20M over Christmas weekend, near-twin of Nosferatu debut
 2026-12-29 | boxoffice9920 | Avengers: Doomsday crosses $1.5B worldwide ($1.54B, $637M domestic) in two weekends; Disney passes $6B for 2026
 2026-12-29 | rexopov | HBO's Harry Potter premiere hits record 46.8M global viewers in 3 days (beats House of the Dragon's 28.8M)
+2026-12-30 | boxoffice9920 | Neon's "Artificial" (Guadagnino) opens to $91,166 per-theater avg ($455,832, 5 theaters) after Amazon MGM passed; nationwide Jan 8
