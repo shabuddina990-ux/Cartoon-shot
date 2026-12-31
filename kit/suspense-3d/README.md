@@ -11,6 +11,13 @@ The user reads "stayed to watch" about 60% in YouTube Studio and wants at least 
 - Look at stills at 0, 0.15, 0.3, 0.55, 0.8, 1.2, 1.7, 2.2, 2.6. Examples: SH[0] and the next shots in rideshare-two-drivers/story.js and boss-deepfake-call/story.js.
 - After the opening: no shot longer than 2.5 seconds without a change of picture, movement in every shot, and cut every line that does not move the story. 25 to 35 seconds in all.
 
+### First result, 2026-12-31 (Two Drivers, on YouTube 21:34 IST)
+Studio after 29 minutes and 131 views: 45.8% stayed, 54.2% swiped. A small sample, but no sign that fast cuts alone help. The best video so far, It's Not Dad (2.8K), opens slowly but is understood at once: "IT SOUNDS LIKE DAD. IT'S NOT DAD." "WHICH ONE IS FAKE?" needs the viewer to know first what the two people are. So for the next NEW stories, test clarity first:
+- One place everybody knows (own front door, bedroom, phone, car), one person, one threat. No crowd, no second object.
+- Hook text says the whole problem in plain words a 10-year-old gets without sound ("MOM IS CALLING. MOM IS HERE."), the first spoken line says the same.
+- One strong face or threat held for about 1.5 seconds, then the second picture that contradicts it. At most 3 pictures in the first 3 seconds.
+Write in series.md which kind each video is (fast or clear), so that the shares can be compared after 24 hours.
+
 ## Make an episode
 Work in a copy: `cp -r kit/suspense-3d /tmp/ep && cd /tmp/ep && bash setup.sh <repo>/kit/experiment` (ends with "3d kit ready").
 1. vo.py: `RO` = roles (stock voice, speed, pitch), `L` = lines (role, text, pause after). Run it: writes st.npz (a stem per role) and tl.json (line and word times, mouth envelope). "??" lists lines heard differently: reword unless only spelling or numbers differ.
