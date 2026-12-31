@@ -1,6 +1,16 @@
 # 3D suspense Shorts (three.js, English, one voice per character). Both daily slots since 2026-12-31
 First episode: "It's Not Dad" (AI copy of Dad's voice at the door, 3 AM). The files here are that episode; the user liked it and wants more like it.
 
+## THE OPENING (most important, rule since 2026-12-31)
+The user reads "stayed to watch" about 60% in YouTube Studio and wants at least 70 to 80%. Compared frame by frame, the first five openings failed because: Dad = empty door from far away and no voice for 1 second; Flat Tire = almost black, the man appears after 0.7 s; Hotel = backs of heads for 2 s; Two Drivers and Boss, first version = people standing still with calm faces. So:
+- Frame 0: one terrified face close to the camera (eyes and mouth wide, hands up), looking around, and the danger already behind it, moving toward the camera. The picture must work without sound and without text.
+- The threat runs, leans or reaches in; the camera pushes in fast and shakes a little. Nobody stands with hanging arms in the first 3 seconds.
+- 4 to 5 pictures in the first 2.7 seconds, cut on words: face, threat, close-up of the threat, second close-up, both.
+- First word before 0.2 s, a hit in the sound at 0, a short whoosh and thump on every cut (mix.py adds them to a finished sound).
+- Hook text at y 290 to 300 (never over eyes), captions never over the mouth.
+- Look at stills at 0, 0.15, 0.3, 0.55, 0.8, 1.2, 1.7, 2.2, 2.6. Examples: SH[0] and the next shots in rideshare-two-drivers/story.js and boss-deepfake-call/story.js.
+- After the opening: no shot longer than 2.5 seconds without a change of picture, movement in every shot, and cut every line that does not move the story. 25 to 35 seconds in all.
+
 ## Make an episode
 Work in a copy: `cp -r kit/suspense-3d /tmp/ep && cd /tmp/ep && bash setup.sh <repo>/kit/experiment` (ends with "3d kit ready").
 1. vo.py: `RO` = roles (stock voice, speed, pitch), `L` = lines (role, text, pause after). Run it: writes st.npz (a stem per role) and tl.json (line and word times, mouth envelope). "??" lists lines heard differently: reword unless only spelling or numbers differ.
