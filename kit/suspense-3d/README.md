@@ -28,3 +28,10 @@ Hotel room 217 (TV wall at z=0, bed at the back, smoke detector, desk phone) and
 - People at z 2.5 looking at the TV: camera at z 0.4 to 1.0, fov 52 to 62, aim at y 1.2 so the mouth stays above the captions.
 - A phone voice with a short "Front desk." was heard wrong; a full sentence ("This is the front desk.") works.
 - Download refused with 429 on a shared address: the message says how long to wait.
+
+## Fourth and fifth set (made 2026-12-31): rideshare-two-drivers/ and boss-deepfake-call/
+Here s.html is generated: edit story.js (people, set, SH shots, overlay), then `python3 gen.py .` in the working copy (it needs the folders hotel-tv and flat-tire-car beside it). gen.py also fixes the eyelids (no white band above the eyes) and adds person() options: beanie, scarf, muffs, stub.
+- rideshare-two-drivers: snowy city street at night, ride(x) = white car with nose to the camera and a snowed-in plate, tablets card(bg, lines), phone close-up PN, diner front behind the person (FC), falling snow, drawBW = figure in the lit back seat window.
+- boss-deepfake-call: office with a wall screen and a door, city window behind, laptop with a payment page. The screen shows a "studio" far away (ST positions); tvM uniforms: g = glitch, m = share of the second face, off = black.
+- `WD(line, word)` gives the time of a word: cut on words, not on guessed seconds.
+- Text on a tablet belongs in its top third, the caption covers the rest.
