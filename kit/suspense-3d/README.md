@@ -51,3 +51,8 @@ Cabin (z 0..2.3, doors at z=0, BW = back wall, SW = side walls), garage P2 (GA) 
 - The grin: person `man` has p.grin (default on while he is silent), a curved crescent of teeth on the face plus mad .9 and fear .35. This is by far the scariest face so far; without it he only looked sad.
 - Shots in the lobby: hide CB (the cabin front throws a shadow on the faces).
 - build.sh takes the opening cuts as CUTS=0.62,0.96,... and runs mix.py itself. Rendering took under 4 minutes.
+
+## Seventh set (made 2026-12-31): box-with-eyes/
+Street at sunset with houses on both sides (house(x, z, turn, wall color, door color)), porch, lawn, mkBox() = cardboard box with eyes, lid, gloved hands, legs and a wet look (set(t,{open,mad,lx,lid,hands,legs,run,wet})), water(t,on) = sprinklers, police(t) = car with blinking lights, phone PN with screens PS, HB = open box a person stands in.
+- `sd` moves the blink: check that nobody blinks in frame 0.
+- Phone in front of something: phone at x -0.065, the thing behind it at x 0.6, else one covers the other.
