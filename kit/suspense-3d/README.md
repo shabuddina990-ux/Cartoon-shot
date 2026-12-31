@@ -45,3 +45,9 @@ Here s.html is generated: edit story.js (people, set, SH shots, overlay), then `
 - boss-deepfake-call: office with a wall screen and a door, city window behind, laptop with a payment page. The screen shows a "studio" far away (ST positions); tvM uniforms: g = glitch, m = share of the second face, off = black.
 - `WD(line, word)` gives the time of a word: cut on words, not on guessed seconds.
 - Text on a tablet belongs in its top third, the caption covers the rest.
+
+## Sixth set (made 2026-12-31): elevator-no-button/
+Cabin (z 0..2.3, doors at z=0, BW = back wall, SW = side walls), garage P2 (GA) or lobby (LO) behind the doors; doors(0..1), floor display IP, button panel PP with lit states PT, loose hand for button close-ups (press), card CD. gen.py as above.
+- The grin: person `man` has p.grin (default on while he is silent), a curved crescent of teeth on the face plus mad .9 and fear .35. This is by far the scariest face so far; without it he only looked sad.
+- Shots in the lobby: hide CB (the cabin front throws a shadow on the faces).
+- build.sh takes the opening cuts as CUTS=0.62,0.96,... and runs mix.py itself. Rendering took under 4 minutes.
