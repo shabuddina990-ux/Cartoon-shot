@@ -7,3 +7,4 @@
 2026-12-29 | rexopov | HBO's Harry Potter premiere hits record 46.8M global viewers in 3 days (beats House of the Dragon's 28.8M)
 2026-12-30 | boxoffice9920 | Neon's "Artificial" (Guadagnino) opens to $91,166 per-theater avg ($455,832, 5 theaters) after Amazon MGM passed; nationwide Jan 8
 2026-12-30 | rexopov | Netflix Top 10 (Dec 21-27): Cliff Booth film debuts No.1 with 20.9M views; final Emily in Paris season No.1 TV with 12.7M
+2026-12-31 | boxoffice9920 | Avengers: Doomsday passes $1.6B worldwide (tops The Avengers' $1.518B), on track for $700M domestic in 13 days
