@@ -70,3 +70,9 @@ Log cabin living room with a gold mirror on the wall z=0, car inside (CI, seen f
 - addGrin(person) gives any character the grin; switch it with p.grin. Glitch lines over the glass: glit(t, strength).
 - Faces seen from the mirror: call noW() (hides wall and reflected room) and put the camera at z -0.7, else the heads are cut off.
 - The cabin has its own lamp: key light 7 to 9 for close-ups, 13 to 24 for wide shots, more burns the skin white.
+
+## Ninth set (made 2027-01-01): mom-calling/
+Kitchen at night (wall with a real window hole at z=0, yard and fence behind it, blind(0..1), stove, table TB with a second phone). gen.py as above.
+- phone(t, x, y, z, scale, map, live) = big phone in a hand with a LIVE face on it: a copy of the person stands in a studio at x 50 or 60 (ST, UI.st) and is drawn into the screen; buttons and name are a transparent picture in front (PS). gl_(t, strength) = glitch. No glitch in frame 0, it hides the grin.
+- lurk(t, x) = hooded man with round glasses outside the window. Put him at x -0.3, the window bar covers a face at x 0. He is half hidden behind the others from second 4 on.
+- Two people side by side need the camera at z 3.2 or more, else the left face is cut off.
