@@ -63,3 +63,10 @@ Cabin (z 0..2.3, doors at z=0, BW = back wall, SW = side walls), garage P2 (GA) 
 Street at sunset with houses on both sides (house(x, z, turn, wall color, door color)), porch, lawn, mkBox() = cardboard box with eyes, lid, gloved hands, legs and a wet look (set(t,{open,mad,lx,lid,hands,legs,run,wet})), water(t,on) = sprinklers, police(t) = car with blinking lights, phone PN with screens PS, HB = open box a person stands in.
 - `sd` moves the blink: check that nobody blinks in frame 0.
 - Phone in front of something: phone at x -0.065, the thing behind it at x 0.6, else one covers the other.
+
+## Eighth set (made 2027-01-01): mirror-smiled/
+Log cabin living room with a gold mirror on the wall z=0, car inside (CI, seen from the dashboard), rear-view mirror close-up (CM), cabin and car in the snow (EX). gen.py as above.
+- The mirror is a hole in the wall: room() is built twice, the second with scale.z=-1, and a second copy of the person stands at z<0. So the reflection can do what it wants. Reading text in it = plane turned to the camera.
+- addGrin(person) gives any character the grin; switch it with p.grin. Glitch lines over the glass: glit(t, strength).
+- Faces seen from the mirror: call noW() (hides wall and reflected room) and put the camera at z -0.7, else the heads are cut off.
+- The cabin has its own lamp: key light 7 to 9 for close-ups, 13 to 24 for wide shots, more burns the skin white.
