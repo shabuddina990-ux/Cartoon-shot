@@ -8,3 +8,4 @@
 2026-12-30 | boxoffice9920 | Neon's "Artificial" (Guadagnino) opens to $91,166 per-theater avg ($455,832, 5 theaters) after Amazon MGM passed; nationwide Jan 8
 2026-12-30 | rexopov | Netflix Top 10 (Dec 21-27): Cliff Booth film debuts No.1 with 20.9M views; final Emily in Paris season No.1 TV with 12.7M
 2026-12-31 | boxoffice9920 | Avengers: Doomsday passes $1.6B worldwide (tops The Avengers' $1.518B), on track for $700M domestic in 13 days
+2027-01-01 | boxoffice9920 | Avengers: Doomsday (~$681M domestic, 12 days) passes Infinity War and Titanic to become No. 9 all-time domestic; Titanic out of top 10
