@@ -76,3 +76,10 @@ Kitchen at night (wall with a real window hole at z=0, yard and fence behind it,
 - phone(t, x, y, z, scale, map, live) = big phone in a hand with a LIVE face on it: a copy of the person stands in a studio at x 50 or 60 (ST, UI.st) and is drawn into the screen; buttons and name are a transparent picture in front (PS). gl_(t, strength) = glitch. No glitch in frame 0, it hides the grin.
 - lurk(t, x) = hooded man with round glasses outside the window. Put him at x -0.3, the window bar covers a face at x 0. He is half hidden behind the others from second 4 on.
 - Two people side by side need the camera at z 3.2 or more, else the left face is cut off.
+
+## Tenth set (made 2027-01-02): back-seat-caller/
+Parking garage (GA, 30 m to the right at GX), guard's booth (BO) with a live monitor, car inside (CI, steering wheel and passenger seat in front), ignition close-up (IG), rear-view mirror (CM), key ring mkKeys(). gen.py as above.
+- mcar = red SUV with see-through windows; inD(t) seats a person in it (scale .8, y .05, legs hidden, else the feet show under the car). Cameras that look into it stay below y 1.95, else the roof hides the face.
+- The booth monitor is drawn by `spy` from the real garage scene when UI.mon is set (shot code at the end of story.js).
+- Scary face close-up: key light from below ([-.15,.75,.85], strength 2.6) and low ambient.
+- Keys in a hand: camera at z 2.9 or more, else the red fob is cut off.
