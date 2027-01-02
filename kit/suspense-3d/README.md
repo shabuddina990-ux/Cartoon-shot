@@ -83,3 +83,9 @@ Parking garage (GA, 30 m to the right at GX), guard's booth (BO) with a live mon
 - The booth monitor is drawn by `spy` from the real garage scene when UI.mon is set (shot code at the end of story.js).
 - Scary face close-up: key light from below ([-.15,.75,.85], strength 2.6) and low ambient.
 - Keys in a hand: camera at z 2.9 or more, else the red fob is cut off.
+
+## Eleventh set (made 2027-01-02): robot-stranger/
+Hall with a red front door (window hole, smart lock LK, hand bolt BT), router WF and plug PG on the wall, the same door seen from the porch (PO at x 50, house number 12). gen.py as above.
+- bot(t, {x, z, face, al, ar, hz, lean, col, li}) = home robot with grabber arms. face: 'live' = the man on the porch drawn into the screen, 'cute', 'off', 'e0' to 'e2' = evil with the mouth closed to open. UI.zm=1 brings the man's face closer on the screen: use it when the robot is small in the picture.
+- lock(0..1, color), bolt(0..1), wifi(0/1), lurk(t, x) = the man behind the door window.
+- On drawn faces, eyebrows must go down toward the nose, the other way looks sad.
